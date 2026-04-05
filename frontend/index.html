@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignalStream | Real-Time Notifications</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- SockJS and STOMP Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/sockjs-client/1.6.1/sockjs.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/stomp.js/2.3.3/stomp.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SignalStream</h1>
+            <p>Real-time data flow via Kafka & WebSockets</p>
+            <div id="status" class="status-indicator">Connecting...</div>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <input type="text" id="messageInput" placeholder="Type a notification message...">
+                <button id="sendBtn">Send Pulse</button>
+            </div>
+
+            <div class="feed-container">
+                <h3>Live Feed</h3>
+                <div id="messageFeed">
+                    <!-- Messages will appear here -->
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
